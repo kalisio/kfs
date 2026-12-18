@@ -1,13 +1,20 @@
 # kfs
 
 [![Latest Release](https://img.shields.io/github/v/tag/kalisio/kfs?sort=semver&label=latest)](https://github.com/kalisio/kfs/releases)
-[![CI](https://github.com/kalisio/kfs/actions/workflows/main.yaml/badge.svg)](https://github.com/kalisio/kfs/actions/workflows/main.yaml)
-[![Quality Gate Status](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-kfs&metric=alert_status&token=sqb_3e3da8c91abe98896640284af9eb2a3672897d94)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-kfs)
-[![Maintainability Issues](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-kfs&metric=software_quality_maintainability_issues&token=sqb_3e3da8c91abe98896640284af9eb2a3672897d94)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-kfs)
-[![Coverage](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-kfs&metric=coverage&token=sqb_3e3da8c91abe98896640284af9eb2a3672897d94)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-kfs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Kalisio Features Service**
+
+
+> [!IMPORTANT]
+> This service has moved to the [`service-ekosystem`](https://github.com/kalisio/service-ekosystem) monorepo.
+>
+> Please use and follow the version maintained in [`packages/service-kfs`](https://github.com/kalisio/service-ekosystem/tree/master/packages/service-kfs) from now on.
+>
+> This repository is no longer maintained.
+
+
+<details> <summary>Legacy documentation</summary>
 
 **kfs** is a lightweight service that let you distribute geospatial data from applications developed using the [Kalisio Development Kit](KDK) like [Kano](https://kalisio.github.io/kano/) using the [OGC API Features](https://ogcapi.ogc.org/features/) standard (a.k.a. WFS v3). 
 
@@ -128,6 +135,19 @@ This project is sponsored by
 
 ![Kalisio](https://s3.eu-central-1.amazonaws.com/kalisioscope/kalisio/kalisio-logo-black-256x84.png)
 
+</details>
+
 ## License
 
-This project is licensed under the MIT License - see the [license file](./LICENSE.md) for details
+Licensed under the [MIT license](LICENSE.md).
+
+Copyright (c) 2017-present [Kalisio](https://kalisio.com)
+
+
+<a href="https://kalisio.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg">
+    <img alt="Kalisio" src="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg" height="96">
+  </picture>
+</a>
